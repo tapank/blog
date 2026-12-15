@@ -1,219 +1,236 @@
 <!DOCTYPE html>
-<html lang="en-us">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <title>Tapan Karecha</title>
+  <meta name="theme-color" content="#e8edef">
+  <title>Tapan Karecha — Engineering Leader &amp; Advisor</title>
   <meta name="author" content="Tapan Karecha">
-  <meta name="description" content="Tapan Karecha — Engineering Leader with 20+ years of experience building and scaling software teams. Open to technical advisory, mentoring, and consulting.">
-  <link rel="icon" type="image/png" href="/favicon.png">
-
-  <script async
-    src="https://www.googletagmanager.com/gtag/js?id=G-B15DFJNCEQ"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-B15DFJNCEQ');
+  <meta name="description" content="Engineering leader with 20+ years of experience building teams, products, and dependable software. Open to technical advisory, mentoring, and consulting.">
+  <link rel="canonical" href="https://karecha.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://karecha.com/">
+  <meta property="og:title" content="Tapan Karecha — Engineering Leader &amp; Advisor">
+  <meta property="og:description" content="Engineering leader with 20+ years of experience building teams, products, and dependable software. Open to technical advisory, mentoring, and consulting.">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Tapan Karecha",
+    "url": "https://karecha.com/",
+    "jobTitle": "Engineering Leader and Technical Advisor",
+    "description": "Engineering leader with 20+ years of experience building teams, products, and dependable software. Open to technical advisory, mentoring, and consulting.",
+    "sameAs": ["https://www.linkedin.com/in/tapanjk"],
+    "knowsAbout": [
+      "Engineering leadership",
+      "Software product development",
+      "Team building and mentoring",
+      "Software reliability and engineering practices"
+    ]
+  }
   </script>
-
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <style>
-    html {
-      overflow-y: scroll;
+    :root { color-scheme: light dark; --ink:#111c26; --muted:#3f4e5b; --line:#c6ced8; --paper:#fff; --wash:#e9edf4; --accent:#315b91; --accent-wash:#dce6f3; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; background:var(--wash); color:var(--ink); font:16px/1.65 'DM Sans',system-ui,sans-serif; }
+    a { color:var(--accent); text-underline-offset:3px; }
+    a:hover { text-decoration-thickness:2px; }
+    .page { width:min(100% - 32px, 920px); margin:48px auto; background:var(--paper); box-shadow:0 12px 50px #17233112; }
+    header { padding:64px 72px 48px; background:linear-gradient(125deg,#dce6f3,#f8f9fc 72%); border-bottom:1px solid var(--line); }
+    .eyebrow { margin:0 0 12px; color:var(--accent); font-size:.78rem; font-weight:700; letter-spacing:.14em; text-transform:uppercase; }
+    h1,h2,h3 { font-family:Manrope,'DM Sans',sans-serif; line-height:1.25; }
+    h1 { margin:0; font-size:clamp(2.4rem,6vw,3.5rem); letter-spacing:-.045em; }
+    .role { margin:8px 0 16px; font-size:1.2rem; font-weight:600; }
+    .intro { max-width:690px; margin:0; color:var(--muted); font-size:1.08rem; }
+    .contact { display:flex; flex-wrap:wrap; gap:8px 20px; margin-top:24px; font-size:.94rem; }
+    .actions { display:flex; flex-wrap:wrap; gap:12px; margin-top:26px; }
+    .button { display:inline-flex; align-items:center; justify-content:center; min-height:44px; padding:9px 16px; border:1px solid var(--accent); border-radius:5px; background:var(--accent); color:white; font-weight:700; text-decoration:none; }
+    .button.secondary { background:transparent; color:var(--accent); }
+    main { padding:12px 72px 56px; }
+    section { margin-top:38px; }
+    h2 { display:flex; align-items:center; gap:12px; margin:0 0 20px; font-size:1.27rem; letter-spacing:-.02em; }
+    h2:after { content:""; height:1px; flex:1; background:var(--line); }
+    .focus { display:grid; grid-template-columns:repeat(3,1fr); gap:14px; }
+    .focus div { padding:16px; border:1px solid var(--line); border-radius:6px; background:#fff; }
+    .focus strong { display:block; margin-bottom:4px; font-family:Manrope,sans-serif; font-size:.96rem; }
+    .focus span { color:var(--muted); font-size:.9rem; }
+    .timeline { position:relative; margin-left:7px; padding-left:26px; border-left:1px solid var(--line); }
+    article { position:relative; padding:0 0 25px; break-inside:avoid; }
+    article:last-child { padding-bottom:0; }
+    article:before { position:absolute; top:7px; left:-32px; width:11px; height:11px; border:2px solid var(--accent); border-radius:50%; background:var(--paper); content:""; }
+    h3 { margin:0; font-size:1.04rem; }
+    .dates { margin:3px 0 8px; color:var(--muted); font-size:.88rem; }
+    article p { margin:0 0 8px; }
+    ul { margin:7px 0 0; padding-left:20px; }
+    li { margin:3px 0; }
+    .education { margin:0; }
+    footer { padding:20px 72px; border-top:1px solid var(--line); color:var(--muted); font-size:.84rem; }
+    @media (prefers-color-scheme:dark) {
+      :root { color-scheme:dark; --ink:#f0f4f6; --muted:#c2ccd2; --line:#45505e; --paper:#202631; --wash:#151a22; --accent:#a8c5f0; --accent-wash:#29364b; }
+      header { background:linear-gradient(125deg,#29364b,#202631 70%); }
+      .focus div { background:#202a31; }
+      article:before { background:var(--paper); }
     }
-    body {
-      max-width: 680px;
-      margin: 16px auto;
-      padding: 0 16px;
-      font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
-      font-size: 15px;
-      line-height: 1.48;
-      color: #222;
-      background: #fff;
-    }
-    h1, h2, h3 {
-      line-height: 1.2;
-    }
-    h1 {
-      margin: 0 0 0.15em;
-      font-size: 1.5em;
-    }
-    header p {
-      margin: 0.2em 0 0;
-    }
-    h2 {
-      margin: 1.4em 0 0.6em;
-      padding-bottom: 0.2em;
-      font-size: 1.1em;
-      border-bottom: 1px solid #ddd;
-    }
-    h3 {
-      margin: 1.1em 0 0.1em;
-      font-size: 1em;
-    }
-    .dates {
-      margin: 0 0 0.35em;
-      font-family: Consolas, 'Liberation Mono', Menlo, Courier, monospace;
-      font-size: 0.85em;
-      color: #555;
-    }
-    article {
-      padding: 8px 0;
-    }
-    p {
-      margin: 0.5em 0;
-    }
-    ol, ul {
-      margin: 0.35em 0 0.7em;
-      padding-left: 1.4em;
-    }
-    li {
-      margin-bottom: 0.2em;
-    }
-    a {
-      color: inherit;
-    }
-    footer {
-      margin-top: 2em;
-      padding-top: 0.75em;
-      border-top: 1px solid #ddd;
-      font-size: 0.85em;
-    }
-    @media (prefers-color-scheme: dark) {
-      body {
-        color: #e4e4e4;
-        background: #1e1e1e;
-      }
-      h2 {
-        border-bottom-color: #444;
-      }
-      .dates {
-        color: #aaa;
-      }
-      a:link {
-        color: #6cf;
-      }
-      a:visited {
-        color: #bdf;
-      }
-      footer {
-        border-top-color: #444;
-      }
+    @media (max-width:650px) {
+      .page { width:100%; margin:0; }
+      header { padding:42px 24px 34px; }
+      main { padding:6px 24px 42px; }
+      footer { padding:18px 24px; }
+      .focus { grid-template-columns:1fr; }
+      section { margin-top:32px; }
     }
     @media print {
-      body {
-        max-width: none;
-        margin: 0;
-        padding: 0;
-        color: #000;
-        background: #fff;
-        font-size: 10pt;
-      }
-      h2 {
-        border-bottom-color: #999;
-      }
-      .dates {
-        color: #444;
-      }
-      a {
-        color: #000;
-        text-decoration: none;
-      }
-      footer {
-        border-top-color: #999;
-      }
+      :root { color-scheme:light; --ink:#172331; --muted:#495560; --line:#cbd2d7; --paper:#fff; --wash:#fff; --accent:#315b91; }
+      @page { size:letter; margin:0.4in 0.48in; }
+      body { background:#fff; color:#172331; font-family:Arial, Helvetica, sans-serif; font-size:10.5pt; line-height:1.45; }
+      h1,h2,h3,.focus strong { font-family:Arial, Helvetica, sans-serif; }
+      .page { width:auto; max-width:none; margin:0; box-shadow:none; }
+      header { padding:0 0 14px; background:#fff; }
+      h1 { font-size:25pt; }
+      .role { font-size:11pt; margin:4px 0 7px; }
+      .intro { font-size:10.5pt; }
+      .contact { margin-top:8px; gap:3px 12px; font-size:8.7pt; }
+      .actions { display:none; }
+      main { padding:0; }
+      section { margin-top:19px; }
+      h2 { margin-bottom:9px; font-size:11.5pt; }
+      .focus { gap:7px; }
+      .focus div { padding:8px; }
+      .focus strong { margin-bottom:3px; font-size:9pt; }
+      .focus span { font-size:8pt; }
+      .timeline { padding-left:15px; }
+      article { padding-bottom:12px; }
+      article:before { left:-21px; width:8px; height:8px; }
+      h3 { font-size:10.5pt; }
+      .dates { margin:2px 0 4px; font-size:8pt; }
+      ul { margin:4px 0 0; padding-left:17px; }
+      li { margin:2px 0; }
+      article p { margin-bottom:4px; }
+      footer { padding:10px 0 0; }
+      a { color:inherit; text-decoration:none; }
+      a[href^="mailto:"]:after, a[href^="tel:"]:after { content:""; }
+      * { print-color-adjust:exact; -webkit-print-color-adjust:exact; }
     }
   </style>
 </head>
 <body>
-  <main>
-    <article>
-      <header>
-        <h1>Tapan Karecha</h1>
-        <p>Phone: +91 9989 670950</p>
-        <p>Email: <a href="mailto:tapan@karecha.com">tapan@karecha.com</a></p>
-      </header>
-
-      <h2>Introduction</h2>
-
-      <p>As an engineering leader, my most significant contributions are in three core areas of software development:</p>
-
-      <ol>
-        <li>Growing high-caliber software development teams and mentoring people</li>
-        <li>Software product design, development, and project execution</li>
-        <li>Software engineering practices and processes</li>
-      </ol>
-
-      <p>I have delivered multiple software products while consistently improving engineering practices—ensuring high quality, reliability, and maintainability so teams direct their effort toward building and improving systems rather than fighting production issues. I have also scaled teams by hiring new talent and mentored team members to support their career growth.</p>
-
-      <h2>Experience</h2>
-
-      <h3>Retired — Open to Advisory, Mentoring &amp; Consulting</h3>
-      <p class="dates">December 2023 – Present</p>
-      <p>Retired from full-time corporate roles in December 2023. Currently open to technical advisory, mentoring, and consulting engagements.</p>
-
-      <h3>Director of Engineering, Bayer</h3>
-      <p class="dates">April 2020 – November 2023</p>
-      <p>Led Digital Incubator Engineering for Asia Pacific.</p>
-      <ul>
-        <li>Addressed critical security issues and reduced production error rates while migrating engineering operations infrastructure from Climate Engineering to Bayer Engineering.</li>
-        <li>Streamlined development processes to eliminate waste and improve efficiency through effective branching strategies, automated build and deployment, application versioning, and observability/monitoring.</li>
-        <li>Improved collaboration with stakeholders, delivered impactful product enhancements, and launched new experiments.</li>
-      </ul>
-
-      <h3>Senior Engineering Manager, RedMart (now part of Lazada)</h3>
-      <p class="dates">June 2017 – March 2020</p>
-      <ul>
-        <li>Owned Order Management, Fulfillment Gateway, and Last Mile Transport Operations Tech—business-critical verticals meeting stringent SLAs for service uptime and business continuity.</li>
-        <li>Built the order gateway enabling the RedMart channel launch on lazada.sg.</li>
-        <li>Built and launched new delivery models, including On-Demand Delivery and Overnight Deliveries.</li>
-      </ul>
-
-      <h3>Director of Engineering, Urban Ladder</h3>
-      <p class="dates">June 2015 – January 2017</p>
-      <p>Joined in June 2015 as Senior Engineering Manager for the online store backend stack before transitioning to Director of Engineering.</p>
-      <ul>
-        <li>Owned development and maintenance of SCM, Payments, CRM, Logistics, Order Management, and Inventory Management.</li>
-        <li>Streamlined Scrum adoption across Tech teams and partner business organizations.</li>
-        <li>Delivered large-scale projects and engineering initiatives while hiring across all levels, including EMs, SDEs, and SDETs.</li>
-      </ul>
-
-      <h3>Amazon Development Center</h3>
-      <p class="dates">March 2013 – November 2014</p>
-      <ul>
-        <li>Grew a team from 5 SDEs to 14 SDEs and a Technical Program Manager (TPM), and hired SDMs, SDEs, QA Engineers, and TPMs for other teams in the business unit.</li>
-        <li>Owned Amazon-wide, public-facing web applications enabling sellers to submit IRS tax forms, used across Kindle Publishing, Amazon App Store, Amazon Marketplace, and other Amazon businesses.</li>
-        <li>Recognized for engineering excellence best practices, achieving the lowest operational burden and five-nines availability for owned applications and services.</li>
-      </ul>
-
-      <h3>Engineering Manager &amp; Software Developer, HP Software</h3>
-      <p class="dates">July 2000 – February 2013</p>
-      <ul>
-        <li>Transitioned from Software Developer to Engineering Manager, delivering multiple releases of two enterprise-grade software products used globally by telecom service providers, banks, manufacturers, and governments.</li>
-        <li>Enabled solution delivery teams at major clients—including Vodafone (Germany), Telstra (Australia), and KTF (South Korea)—earning multiple high-profile awards.</li>
-      </ul>
-
-      <h3>Sun Certified Java Trainer, Intelligroup Asia Pvt Ltd</h3>
-      <p class="dates">September 1999 – June 2000</p>
-      <p>Taught Java as it was emerging as the de facto language for business applications. This was my first role in the IT industry after working for a decade in construction.</p>
-
-      <h3>Civil Engineer, Private Construction Companies (Rajkot, Gujarat)</h3>
-      <p class="dates">February 1990 – August 1999</p>
-      <p>Worked in various civil engineering capacities, managing the construction of more than 90 commercial and residential complexes in Rajkot.</p>
-
-      <h2>Education</h2>
-
-      <p>Bachelor of Engineering, Saurashtra University, Gujarat, India.</p>
-    </article>
-  </main>
-
-  <footer>
-    <p>&copy; <span id="year">2026</span> <strong>Tapan Karecha</strong></p>
-  </footer>
-
-  <script>
-    document.getElementById('year').textContent = new Date().getFullYear();
-  </script>
+  <div class="page">
+    <header>
+      <p class="eyebrow">Engineering leadership · Advisory · Mentoring</p>
+      <h1>Tapan Karecha</h1>
+      <p class="role">Engineering Leader &amp; Technical Advisor</p>
+      <p class="intro">I help teams build dependable products and strong engineering practices. Across 20+ years in software, I have led teams, delivered business-critical systems, and improved the way organizations hire, build, and operate software. I’m open to technical advisory, mentoring, and consulting engagements.</p>
+      <div class="contact" aria-label="Contact information">
+        <a href="tel:+919989670950">+91 9989 670950</a>
+        <a href="mailto:tapan@karecha.com">tapan@karecha.com</a>
+        <a href="https://www.linkedin.com/in/tapanjk">LinkedIn</a>
+      </div>
+      <div class="actions">
+        <a class="button" href="/TapanKarecha_Resume.pdf" download>Download résumé (PDF)</a>
+        <a class="button secondary" href="mailto:tapan@karecha.com?subject=Advisory%20or%20mentoring%20inquiry">Get in touch</a>
+      </div>
+    </header>
+    <main>
+      <section aria-labelledby="focus-title">
+        <h2 id="focus-title">How I can help</h2>
+        <div class="focus">
+          <div><strong>Teams &amp; people</strong><span>Hiring, team growth, coaching, and leadership development.</span></div>
+          <div><strong>Products &amp; delivery</strong><span>Product engineering, architecture, execution, and business-critical launches.</span></div>
+          <div><strong>Engineering practice</strong><span>Quality, delivery workflows, reliability, observability, and operational health.</span></div>
+        </div>
+      </section>
+      <section aria-labelledby="experience-title">
+        <h2 id="experience-title">Experience</h2>
+        <div class="timeline">
+          <article>
+            <h3>Independent · Technical Advisory, Mentoring &amp; Consulting</h3>
+            <p class="dates">December 2023 – Present</p>
+            <p>Retired from full-time corporate roles in December 2023; currently open to selected advisory, mentoring, and consulting engagements.</p>
+          </article>
+          <article>
+            <h3>Director of Engineering · Bayer</h3>
+            <p class="dates">April 2020 – November 2023 · Bangalore, India</p>
+            <ul>
+              <li>Led Digital Incubator Engineering for Asia Pacific and built the team’s software engineering hiring process.</li>
+              <li>Addressed critical security issues and introduced CI/CD, application versioning, observability, and monitoring across backend services and Android apps.</li>
+              <li>Led the successful transition of engineering operations infrastructure from Climate Engineering to Bayer Engineering while reducing production errors.</li>
+            </ul>
+          </article>
+          <article>
+            <h3>Senior Engineering Manager · RedMart (now part of Lazada)</h3>
+            <p class="dates">June 2017 – March 2020 · Bangalore, India</p>
+            <ul>
+              <li>Led Order Management, Fulfillment Gateway, and Last Mile Transport Operations technology, supporting critical service uptime and business continuity.</li>
+              <li>Built the order gateway that enabled RedMart’s launch on lazada.sg, a successful hard cutover from redmart.com.</li>
+              <li>Launched On-Demand and Overnight delivery models, and ramped up Bangalore teams as ownership transitioned from Singapore.</li>
+            </ul>
+          </article>
+          <article>
+            <h3>Director of Engineering · Urban Ladder</h3>
+            <p class="dates">April 2016 – January 2017 · Bangalore, India</p>
+            <ul>
+              <li>Led engineering across supply chain, finance, CRM, logistics, payments, order management, and inventory.</li>
+              <li>Launched warehouse automation, vendor portal, Salesforce CRM integration, and order, inventory, and payment services.</li>
+              <li>Hired senior engineers and strengthened Scrum adoption across technology and partner business teams.</li>
+            </ul>
+          </article>
+          <article>
+            <h3>Senior Engineering Manager · Urban Ladder</h3>
+            <p class="dates">June 2015 – March 2016 · Bangalore, India</p>
+            <ul>
+              <li>Led the online store backend and helped prepare the architecture and engineering practices for rapid growth.</li>
+              <li>Introduced test automation and continuous integration practices, coached teams in Scrum, and improved hiring across engineering roles.</li>
+            </ul>
+          </article>
+          <article>
+            <h3>Software Development Manager · Amazon Development Center</h3>
+            <p class="dates">March 2013 – November 2014 · Hyderabad, India</p>
+            <ul>
+              <li>Owned public-facing, Amazon-wide applications for seller IRS tax submissions, used across Kindle Publishing, Amazon Appstore, Marketplace, and other businesses.</li>
+              <li>Grew a team from 5 to 14 software development engineers and a technical program manager; also hired across other teams.</li>
+              <li>Recognized for engineering practices associated with the team’s lowest operational burden and five-nines service availability.</li>
+            </ul>
+          </article>
+          <article>
+            <h3>Engineering Manager · HP Software</h3>
+            <p class="dates">July 2004 – February 2013 · Bangalore, India</p>
+            <ul>
+              <li>Led teams of up to 30 engineers across Bangalore, Cupertino, Moscow, and Shanghai, delivering products in telecom mediation and network performance.</li>
+              <li>Managed development, QA, maintenance, releases, process improvement, and hiring for enterprise products used by global organizations.</li>
+            </ul>
+          </article>
+          <article>
+            <h3>Software Analyst · HP Software</h3>
+            <p class="dates">July 2000 – June 2004 · Bangalore, India</p>
+            <ul>
+              <li>Designed and implemented software components and supported major customers including KTF, Vodafone D2, and Telstra.</li>
+              <li>Contributed to the Apache Jakarta Commons Net open-source project.</li>
+            </ul>
+          </article>
+          <article>
+            <h3>Earlier experience · Intelligroup Asia and Sriram Soft</h3>
+            <p class="dates">March 1998 – July 2000 · India</p>
+            <p>Software engineering roles, followed by Java training at Intelligroup. Began my career after a decade working in civil engineering and construction.</p>
+          </article>
+          <article>
+            <h3>Civil Engineer · Private Construction Companies</h3>
+            <p class="dates">February 1990 – August 1999 · Rajkot, Gujarat</p>
+            <p>Managed construction of more than 90 commercial and residential complexes.</p>
+          </article>
+        </div>
+      </section>
+      <section aria-labelledby="education-title">
+        <h2 id="education-title">Education</h2>
+        <p class="education"><strong>Bachelor of Engineering</strong> · Saurashtra University, Gujarat, India</p>
+      </section>
+    </main>
+    <footer>© <span id="year">2026</span> Tapan Karecha · <a href="mailto:tapan@karecha.com">Contact</a></footer>
+  </div>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
 </body>
 </html>
